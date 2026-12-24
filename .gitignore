@@ -1,0 +1,10 @@
+.env*
+*.pem
+*.key
+__pycache__/
+.venv/
+data/
+results/
+*.parquet
+*.out
+*.err
